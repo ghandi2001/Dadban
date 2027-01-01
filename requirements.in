@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+scikit-learn
+sacrebleu
+httpx
+pytest
+pyarrow
